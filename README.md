@@ -1,86 +1,116 @@
-🚀 NexoraAI DevOps
+<div align="center">
 
-Engineering • Automation • Cloud • Platform Engineering
+<img src="branding/logo/nexoraai-primary.png" alt="NexoraAI - Engineering the Intelligent Future" width="850"/>
 
-Building, automating and operating modern infrastructure through practical DevOps engineering.
+# NexoraAI
 
-NexoraAI DevOps is an engineering portfolio focused on CI/CD automation, infrastructure as code, containerization, Kubernetes, cloud platforms, DevSecOps and observability.
+### Engineering the Intelligent Future.
 
-🎯 Engineering Focus
+**AI | DevOps | Cloud | Platform Engineering | Automation | DevSecOps**
 
-Domain	Technologies
-CI/CD Automation	Jenkins, GitHub Actions
-Configuration Management	Ansible, Ansible Tower
-Containers	Docker
-Container Orchestration	Kubernetes, OpenShift
-Infrastructure as Code	Terraform
-Artifact Management	Sonatype Nexus
-Cloud Engineering	AWS, Azure, GCP
-Monitoring	Prometheus, Grafana
-DevSecOps	Security scanning, pipeline security
-GitOps	Argo CD
+[![Brand](https://img.shields.io/badge/Brand-NexoraAI-2563EB)](branding/brand-guidelines.md)
+[![Engineering](https://img.shields.io/badge/Focus-Engineering-06B6D4)](#)
+[![Documentation](https://img.shields.io/badge/Docs-Available-blue)](docs/)
 
-🏗️ Project Portfolio
+</div>
 
-#	Engineering Domain	Focus
-01	AWS & Cloud Engineering	Cloud infrastructure and automation
-02	Jenkins & CI/CD	Build, test and deployment pipelines
-03	Ansible Automation	Configuration and deployment automation
-04	Docker & Containers	Container image creation and management
-05	Kubernetes & OpenShift	Container orchestration
-06	Terraform & IaC	Infrastructure provisioning
-07	Nexus & Artifacts	Artifact repositories and versioning
-08	DevSecOps	Security integration into delivery pipelines
-09	Monitoring & Observability	Metrics, dashboards and monitoring
-10	GitOps	Declarative application delivery
+---
 
-🧩 Engineering Approach
+## About NexoraAI
 
-Each project progressively incorporates:
+NexoraAI is a technology and engineering ecosystem focused on intelligent applications, cloud-native infrastructure, DevOps automation and modern platform engineering.
 
-* Problem statement and objectives
-* Architecture and workflow diagrams
-* Technology stack
-* Prerequisites
-* Installation and configuration
-* Implementation steps
-* Testing and validation
-* Troubleshooting
-* Lessons learned
+Our objective is to explore, build, improve and document practical engineering solutions using modern technologies.
 
-🛠️ Engineering Principles
+## Engineering Domains
 
-1. Automation First — Reduce repetitive operational work.
-2. Infrastructure as Code — Maintain reproducible infrastructure.
-3. Security by Design — Integrate security throughout delivery.
-4. Continuous Improvement — Test, measure and improve implementations.
-5. Observability — Make infrastructure and applications measurable.
-6. Knowledge Sharing — Document practical engineering experience.
+| Domain | Focus |
+|---|---|
+| AI Engineering | AI-powered applications and integrations |
+| DevOps | CI/CD and release automation |
+| Cloud Engineering | AWS, GCP and cloud infrastructure |
+| Platform Engineering | Kubernetes and OpenShift |
+| Infrastructure as Code | Terraform and Ansible |
+| DevSecOps | Security automation and compliance |
+| Observability | Monitoring, logging and reliability |
 
-📈 Project Status
+## Technology Stack
 
-Status	Meaning
-Reference	Project used as a technical reference
-In Progress	Being customized or implemented
-Tested	Successfully validated
-Enhanced	Contains independently developed improvements
+- **CI/CD:** Jenkins, GitHub Actions, Bitbucket
+- **Automation:** Ansible, Ansible Automation Platform
+- **Containers:** Docker, Kubernetes
+- **Cloud:** AWS, Google Cloud Platform
+- **Infrastructure:** Terraform
+- **Artifact Management:** Nexus Repository
+- **Monitoring:** Prometheus, Grafana, ELK
+- **AI/ML:** Python, MLflow and GenAI technologies
 
-👨‍💻 Maintainer
+## Repository Structure
 
-Nisarg Modi
+```text
+NexoraAI-DevOps/
+├── branding/
+│   ├── logo/
+│   ├── favicon/
+│   └── colours/
+├── docs/
+│   ├── architecture/
+│   └── deployment/
+├── projects/
+├── scripts/
+└── README.md
+```
 
-DevOps | Platform Engineering | Infrastructure Automation
+*The structure above describes the intended organization; existing project directories may differ.*
 
-GitHub: Nisarg-Modi
+## Engineering Principles
 
-Product Engineering: NexoraAI
+- Automation first.
+- Infrastructure as Code.
+- Reusable engineering practices.
+- Security integrated into delivery.
+- Observable and maintainable systems.
+- Documented and reproducible deployments.
 
-🌐 NexoraAI
+## Project Documentation
 
-Engineering smarter. Automating better. Delivering continuously.
+Each project should include:
 
-Explore NexoraAI DevOps
+- Project overview and purpose.
+- Architecture and workflow.
+- Technology requirements.
+- Installation and configuration.
+- Deployment instructions.
+- Testing and validation.
+- Known limitations.
+- Original source and applicable attribution.
 
-⚖️ Licensing
+## Brand Identity
 
-Projects remain subject to their applicable licences and copyright requirements.
+**NexoraAI**
+
+Engineering the Intelligent Future.
+
+Brand colours:
+
+- Midnight Navy: `#0B1220`
+- Electric Blue: `#2563EB`
+- AI Cyan: `#06B6D4`
+- Deep Blue: `#172554`
+- Cloud White: `#F8FAFC`
+
+## Attribution and Licensing
+
+This repository may contain third-party projects, source code, examples and engineering references.
+
+Original authorship, copyright notices, licence files and applicable attribution requirements must be retained.
+
+NexoraAI branding identifies this portfolio and its independently developed enhancements. It does not imply ownership of third-party source code.
+
+See `LICENSE-ATTRIBUTION.md` and individual project documentation for applicable details.
+
+## Contact and Ecosystem
+
+**NexoraAI — Engineering the Intelligent Future.**
+
+GitHub: https://github.com/Nisarg-Modi
